@@ -1,4 +1,4 @@
 ## Libraries
 
-* Backend-Framework: http://sparkjava.com/
-* TheMovieDB-Wrapper: https://github.com/UweTrottmann/tmdb-java
+* https://github.com/UweTrottmann/tmdb-java
+* http://sparkjava.com/ (REST-API)
