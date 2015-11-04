@@ -24,8 +24,8 @@ Text-Extraktion
 * Text:
     1. digital erstellt, Text kopierbar
     2. digital erstellt, Text nicht kopierbar (Bilder oder verschlüsselt)
-    2. gescannt mit ORC
-    3. gescannt ohne ORC (oft schief)
+    2. gescannt mit OCR
+    3. gescannt ohne OCR (oft schief)
 * Einrückung von Beschriftungen wie Schildern, Formeln, etc.
 * Voice-over: (V.O), (VO), (V.O.)
 * Szenenwechsel
