@@ -52,23 +52,22 @@ Quelle: https://durian.blender.org/wp-content/uploads/2009/11/1stminute_script_1
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-
 <script name="Sintel">
-    <author>Esther Wouda</author>
-    <cast>
-        <character id="1">Sintel</character>
-        <character id="2">Shaman</character>
-    </cast>
-    <scene type="external" location="Snowy Landscape">
-        <direction>Swirls of snow obscure the rocky formations of a mountain ridge. (...)</direction>
-        <direction>Five ragged men attack a young girl, <character id="1">SINTEL</character>, who brandishes a spiked spear.</direction>
-        <!-- (...) -->
-        <dialog character="2">You’re lucky to be alive. (...)</dialog>
-        <direction>Finally she collapses into the snow, her eyes shut tight.</direction>
-        </direction>BLACK</direction>
-        <dialog character="2">Here, take a sip.</dialog>
+    <scene>
+        <location place="Snowy Landscape" type="external">
+            <direction>Swirls of snow obscure the rocky formations of a mountain ridge. (...)</direction>
+            <direction>Five ragged men attack a young girl, SINTEL, who brandishes a spiked spear.</direction>
+            <!-- (...) -->
+            <dialog character="Shaman">You’re lucky to be alive. (...)</dialog>
+            <direction>Finally she collapses into the snow, her eyes shut tight.</direction>
+            <direction>BLACK</direction>
+            <dialog character="Shaman" type="VO">Here, take a sip.</dialog>
+        </location>
     </scene>
-    <scene type="internal" location="Dark Shaman's Hut">
+    <scene>
+        <location place="Dark Shaman's Hut" type="internal">
+            <!-- (...) -->
+        </location>
         <!-- (...) -->
     </scene>
     <!-- (...) -->
