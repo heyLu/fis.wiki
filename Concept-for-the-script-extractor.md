@@ -63,11 +63,12 @@ Quelle: https://durian.blender.org/wp-content/uploads/2009/11/1stminute_script_1
             <direction>BLACK</direction>
             <dialog character="Shaman" type="VO">Here, take a sip.</dialog>
         </location>
-    </scene>
-    <scene>
         <location place="Dark Shaman's Hut" type="internal">
             <!-- (...) -->
         </location>
+        <!-- (...) -->
+    </scene>
+    <scene>
         <!-- (...) -->
     </scene>
     <!-- (...) -->
