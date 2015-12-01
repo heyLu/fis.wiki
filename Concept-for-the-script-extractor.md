@@ -52,16 +52,16 @@ Quelle: https://durian.blender.org/wp-content/uploads/2009/11/1stminute_script_1
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<script name="Sintel">
+<script>
     <scene>
         <location place="Snowy Landscape" type="external">
-            <direction>Swirls of snow obscure the rocky formations of a mountain ridge. (...)</direction>
-            <direction>Five ragged men attack a young girl, SINTEL, who brandishes a spiked spear.</direction>
+            <direction page="1">Swirls of snow obscure the rocky formations of a mountain ridge. (...)</direction>
+            <direction page="1">Five ragged men attack a young girl, SINTEL, who brandishes a spiked spear.</direction>
             <!-- (...) -->
-            <dialog character="Shaman">You’re lucky to be alive. (...)</dialog>
-            <direction>Finally she collapses into the snow, her eyes shut tight.</direction>
-            <direction>BLACK</direction>
-            <dialog character="Shaman" type="VO">Here, take a sip.</dialog>
+            <dialog character="Shaman" page="1">You’re lucky to be alive. (...)</dialog>
+            <direction page="2">Finally she collapses into the snow, her eyes shut tight.</direction>
+            <direction page="2">BLACK</direction>
+            <dialog character="Shaman" type="VO" page="2">Here, take a sip.</dialog>
         </location>
         <location place="Dark Shaman's Hut" type="internal">
             <!-- (...) -->
