@@ -61,7 +61,7 @@ Quelle: https://durian.blender.org/wp-content/uploads/2009/11/1stminute_script_1
             <dialog character="Shaman" page="1">You’re lucky to be alive. (...)</dialog>
             <direction page="2">Finally she collapses into the snow, her eyes shut tight.</direction>
             <direction page="2">BLACK</direction>
-            <dialog character="Shaman" type="VO" page="2">Here, take a sip.</dialog>
+            <dialog character="Shaman" mode="VO" page="2">Here, take a sip.</dialog>
         </location>
         <location place="Dark Shaman's Hut" type="internal">
             <!-- (...) -->
