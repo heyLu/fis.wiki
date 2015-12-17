@@ -81,25 +81,25 @@ Quelle: https://durian.blender.org/wp-content/uploads/2009/11/1stminute_script_1
             "place": "Snowy Landscape",
             "type": "external",
             "parts": [{
-                "page": "1",
+                "page": 1,
                 "direction": "Swirls of snow obscure the rocky formations of a mountain ridge. (...)"
             },{
-                "page": "1",
+                "page": 1,
                 "direction": "Five ragged men attack a young girl, SINTEL, who brandishes a spiked spear."
             },{
-                "page": "1",
+                "page": 1,
                 "character": "Shaman",
                 "dialog": [
                     "You’re lucky to be alive. (...)"
                 ]
             },{
-                "page": "2",
+                "page": 2,
                 "direction": "Finally she collapses into the snow, her eyes shut tight."
             },{
-                "page": "2",
+                "page": 2,
                 "direction": "BLACK"
             },{
-                "page": "2",
+                "page": 2,
                 "character": "Shaman",
                 "mode": "VO",
                 "dialog": [
