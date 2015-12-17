@@ -61,16 +61,60 @@ Quelle: https://durian.blender.org/wp-content/uploads/2009/11/1stminute_script_1
             <dialog character="Shaman" page="1">You’re lucky to be alive. (...)</dialog>
             <direction page="2">Finally she collapses into the snow, her eyes shut tight.</direction>
             <direction page="2">BLACK</direction>
-            <dialog character="Shaman" mode="VO" page="2">Here, take a sip.</dialog>
+            <dialog character="Shaman" mode="VO" page="2">
+                <direction>(To Sintel)</direction>
+                Here, take a sip.
+            </dialog>
         </location>
         <location place="Dark Shaman's Hut" type="internal">
-            <!-- (...) -->
         </location>
-        <!-- (...) -->
     </scene>
     <scene>
-        <!-- (...) -->
     </scene>
-    <!-- (...) -->
 </script>
 ```
+
+```json
+[
+    [ #Scene
+        { #Location
+            "place": "Snowy Landscape",
+            "type": "external",
+            "parts": [{
+                "page": "1",
+                "direction": "Swirls of snow obscure the rocky formations of a mountain ridge. (...)"
+            },{
+                "page": "1",
+                "direction": "Five ragged men attack a young girl, SINTEL, who brandishes a spiked spear."
+            },{
+                "page": "1",
+                "character": "Shaman",
+                "dialog": [
+                    "You’re lucky to be alive. (...)"
+                ]
+            },{
+                "page": "2",
+                "direction": "Finally she collapses into the snow, her eyes shut tight."
+            },{
+                "page": "2",
+                "direction": "BLACK"
+            },{
+                "page": "2",
+                "character": "Shaman",
+                "mode": "VO",
+                "dialog": [
+                    { "direction": "(To Sintel)" },
+                    "Here, take a sip."
+                ]
+            }]
+        },{ #Location
+            "place": "Dark Shaman's Hut",
+            "type": "internal",
+            "parts": [
+            ]
+        }
+    ],[ #Scene
+    ]
+]
+```
+(Die Kommentare sind offensichtlich kein valides JSON)
