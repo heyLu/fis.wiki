@@ -74,10 +74,10 @@ Quelle: https://durian.blender.org/wp-content/uploads/2009/11/1stminute_script_1
 </script>
 ```
 
-```json
+```js
 [
-    [ #Scene
-        { #Location
+    [ // Scene
+        { // Location
             "place": "Snowy Landscape",
             "type": "external",
             "parts": [{
@@ -107,14 +107,13 @@ Quelle: https://durian.blender.org/wp-content/uploads/2009/11/1stminute_script_1
                     "Here, take a sip."
                 ]
             }]
-        },{ #Location
+        },{ // Location
             "place": "Dark Shaman's Hut",
             "type": "internal",
             "parts": [
             ]
         }
-    ],[ #Scene
+    ],[ // Scene
     ]
 ]
 ```
-(Die Kommentare sind offensichtlich kein valides JSON)
